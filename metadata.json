@@ -1,0 +1,6 @@
+{
+  "name": "Ақдала — Шаруа қожалығы және ет дүкені",
+  "description": "Сиыр мен бұқа санын бақылауға, мал басын есепке алуға және балғын фермерлік етке тапсырыс беруге арналған мобильді сайт.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
